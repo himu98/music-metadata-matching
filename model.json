@@ -1,0 +1,25 @@
+{
+  "features": [
+    "isrc_exact",
+    "title_ratio",
+    "title_tokens",
+    "title_grams",
+    "artist_ratio",
+    "artist_missing",
+    "duration_close",
+    "duration_missing",
+    "version_differs"
+  ],
+  "weights": [
+    0.6663,
+    1.6639,
+    2.4973,
+    3.4407,
+    2.8882,
+    0.0,
+    0.8427,
+    -0.1039,
+    -0.4654
+  ],
+  "bias": -5.7204
+}

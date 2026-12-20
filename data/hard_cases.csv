@@ -1,0 +1,13 @@
+usage_id,source,title,artist,isrc,duration_sec,true_iswc,true_isrc,note
+HC01,radio,Home,North Lantern,,240,T-539.572.182-5,,two different songs called Home: the artist decides
+HC02,radio,Home,Mara Velde,,199,T-343.043.868-5,,same title as HC01
+HC03,radio,HOME,,,,,,no artist and two works share the title: must not auto-match
+HC04,setlist,Night Drive Home,Ivo Rasmussen,,,T-694.923.749-7,,a longer title that contains another song's title
+HC05,dsp,Static,Mara Velde,,180,T-659.496.827-4,,a shorter title contained in Static Hearts
+HC06,radio,Mara Velde - Dont Stop The Rain,,,224,T-127.904.006-9,,artist and title in one field
+HC07,radio,Zurich in July,Yuki Arai,,214,T-645.351.751-9,,registered cover version
+HC08,setlist,Salt and Silver,The Vaults,,,T-874.844.773-7,,unregistered cover: right work but should go to review
+HC09,radio,Golden Avenue,Nadia Fell,,201,,,not in the catalogue: should not match Paper Moon Avenue
+HC10,dsp,Morgenrot (Live),Ivo Rasmussen,CH-X99-25-00040,238,T-482.813.204-8,,valid ISRC wins
+HC11,radio,Senorita Luvia,Los Faroles,,,T-473.622.146-3,,accents stripped and a typo
+HC12,radio,Last Tram,Linden Hours,,239,T-118.902.461-9,,"ambiguous: The Last Tram or Last Tram to Oerlikon, artist decides"
